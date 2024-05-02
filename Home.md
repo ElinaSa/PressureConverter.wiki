@@ -1,6 +1,13 @@
 # Sovelluksen toimintalogiikan suunnittelu
+Sovelluksen käyttöliittymä näyttää seuraavalta:
+
+![image](https://github.com/ElinaSa/PressureConverter/assets/156064412/bdc5d8c7-4807-4350-af74-b17e467aea5a)
+
+Kuvassa on aikaisemman version käyttöliittymä. Tarkoituksena on muuttaa käyttöliittymää niin, että paine voidaan syöttää mihin tahansa tekstikenttään. Kun tekstikenttää lähdetään muokkaamaan, muut tekstikentät asetetaan disabled-tilaan. Kun kenttään on syötetty kelvollinen arvo, aktivoidaan Laske-painike. Laskennan jälkeen Tyhjennä-painike aktivoituu ja Laske-painike asetetaan disabled-tilaan. Tyhjennä-painikkeen painaminen asettaa kaikki tekstikentät enabled-tilaan ja painikkeet disabled-tilaan.
 
 ## Käyttöliittymän toimintalogiikka
+Seuraavassa kuvassa on suunnitelma siitä, miten käyttöliittymän eri komponentit aktivoituvat:
+
 ![AktivointiVuokaavio-Syöttölogiikka drawio](https://github.com/ElinaSa/PressureConverter/assets/156064412/c47d6f0b-d959-4467-b102-7a6311cfe7a3)
 
 ### Syötteen järkevyystarkistus
