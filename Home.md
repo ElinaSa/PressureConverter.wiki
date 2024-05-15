@@ -19,5 +19,5 @@ Seuraavassa kuvassa on suunnitelma siitä, miten käyttöliittymän eri komponen
 ### Arvojen laskentalogiikka
 ![AktivointiVuokaavio-LaskeArvot drawio](https://github.com/ElinaSa/PressureConverter/assets/156064412/1c4261a1-8386-4422-8a3c-8873e5f9c152)
 
-### Lomakkeen tyhjentäminen
+### Lomakkeen tyhjentämisen logiikka
 ![AktivointiVuokaavio-TyhjennäToiminto drawio](https://github.com/ElinaSa/PressureConverter/assets/156064412/f5754f62-06d8-4448-8ea3-8c821c5099d6)
